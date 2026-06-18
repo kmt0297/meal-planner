@@ -623,6 +623,24 @@
         { "item": "pine nuts", "quantity": 2, "unit": "tbsp" }
       ],
       "source": "recipetineats.com"
+    },
+    {
+      "id": "pad-ka-prao",
+      "name": "Pad Ka Prao",
+      "category": "everything_else",
+      "ingredients": [
+        { "item": "ground pork, beef, or chicken", "quantity": 1, "unit": "lb" },
+        { "item": "garlic cloves", "quantity": 7, "unit": "whole" },
+        { "item": "bird's eye chilies", "quantity": 7, "unit": "whole" },
+        { "item": "shallot", "quantity": 1, "unit": "large" },
+        { "item": "vegetable oil", "quantity": 2, "unit": "tbsp" },
+        { "item": "fish sauce", "quantity": 1, "unit": "tbsp" },
+        { "item": "soy sauce or seasoning sauce", "quantity": 2, "unit": "tbsp" },
+        { "item": "dark sweet soy sauce (kecap manis)", "quantity": 1, "unit": "tbsp" },
+        { "item": "oyster sauce", "quantity": 1, "unit": "tbsp" },
+        { "item": "holy basil leaves", "quantity": 1, "unit": "cup" }
+      ],
+      "source": "shesimmers.com"
     }
   ]
 }
