@@ -29,12 +29,11 @@ for r in recipes:
 new_data = json.dumps(embedded, separators=(',', ':'))
 
 html = INDEX_HTML.read_text()
-updated = re.sub(
-    r'const RECIPES_DATA = \[.*?\];',
-    f'const RECIPES_DATA = {new_data};',
-    html,
-    flags=re.DOTALL
-)
+match = re.search(r'const RECIPES_DATA = \[.*?\];', html, re.DOTALL)
+if match:
+    updated = html[:match.start()] + f'const RECIPES_DATA = {new_data};' + html[match.end():]
+else:
+    updated = html
 
 if updated == html:
     print("⚠️  No change detected — RECIPES_DATA pattern not found.")

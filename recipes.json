@@ -5,17 +5,61 @@
       "name": "Healthy Veggie Quinoa",
       "category": "healthy",
       "ingredients": [
-        { "item": "cherry tomatoes", "quantity": 12, "unit": "whole" },
-        { "item": "squash", "quantity": 1, "unit": "whole" },
-        { "item": "zucchini", "quantity": 1, "unit": "whole" },
-        { "item": "vegetable stock", "quantity": 1, "unit": "cup" },
-        { "item": "quinoa", "quantity": 1, "unit": "cup" },
-        { "item": "spinach", "quantity": 1, "unit": "bunch" },
-        { "item": "chili powder", "quantity": 1, "unit": "tbsp" },
-        { "item": "oregano", "quantity": 1, "unit": "tbsp" },
-        { "item": "cumin", "quantity": 1, "unit": "tbsp" },
-        { "item": "salt", "quantity": null, "unit": "to taste" },
-        { "item": "black pepper", "quantity": null, "unit": "to taste" }
+        {
+          "item": "cherry tomatoes",
+          "quantity": 12,
+          "unit": "whole"
+        },
+        {
+          "item": "squash",
+          "quantity": 1,
+          "unit": "whole"
+        },
+        {
+          "item": "zucchini",
+          "quantity": 1,
+          "unit": "whole"
+        },
+        {
+          "item": "vegetable stock",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "item": "quinoa",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "item": "spinach",
+          "quantity": 1,
+          "unit": "bunch"
+        },
+        {
+          "item": "chili powder",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "oregano",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "cumin",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "salt",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "black pepper",
+          "quantity": null,
+          "unit": "to taste"
+        }
       ],
       "instructions": "Cook veggies with spices in a pan. In a separate pot make quinoa with stock. When veggies are mostly cooked and quinoa is done, combine together.",
       "source": "personal"
@@ -25,13 +69,41 @@
       "name": "Spicy Chicken Thighs",
       "category": "everything_else",
       "ingredients": [
-        { "item": "chicken thighs", "quantity": 4, "unit": "whole" },
-        { "item": "garlic cloves", "quantity": 3, "unit": "whole" },
-        { "item": "cayenne pepper", "quantity": null, "unit": "to taste" },
-        { "item": "salt", "quantity": null, "unit": "to taste" },
-        { "item": "black pepper", "quantity": null, "unit": "to taste" },
-        { "item": "cilantro leaves", "quantity": null, "unit": "handful" },
-        { "item": "onion powder", "quantity": null, "unit": "to taste" }
+        {
+          "item": "chicken thighs",
+          "quantity": 4,
+          "unit": "whole"
+        },
+        {
+          "item": "garlic cloves",
+          "quantity": 3,
+          "unit": "whole"
+        },
+        {
+          "item": "cayenne pepper",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "salt",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "black pepper",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "cilantro leaves",
+          "quantity": null,
+          "unit": "handful"
+        },
+        {
+          "item": "onion powder",
+          "quantity": null,
+          "unit": "to taste"
+        }
       ],
       "instructions": "Marinate for minimum two hours. Grill or bake chicken.",
       "source": "personal"
@@ -41,13 +113,33 @@
       "name": "Roasted Garlic Brussels Sprouts",
       "category": "healthy",
       "ingredients": [
-        { "item": "brussels sprouts", "quantity": 1, "unit": "lb" },
-        { "item": "garlic cloves", "quantity": 4, "unit": "whole" },
-        { "item": "olive oil", "quantity": null, "unit": "to coat" },
-        { "item": "salt", "quantity": null, "unit": "to taste" },
-        { "item": "black pepper", "quantity": null, "unit": "to taste" }
+        {
+          "item": "brussels sprouts",
+          "quantity": 1,
+          "unit": "lb"
+        },
+        {
+          "item": "garlic cloves",
+          "quantity": 4,
+          "unit": "whole"
+        },
+        {
+          "item": "olive oil",
+          "quantity": null,
+          "unit": "to coat"
+        },
+        {
+          "item": "salt",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "black pepper",
+          "quantity": null,
+          "unit": "to taste"
+        }
       ],
-      "instructions": "Cut brussels sprouts in half. Mix with all other ingredients. Bake at 400°F for 25 minutes.",
+      "instructions": "Cut brussels sprouts in half. Mix with all other ingredients. Bake at 400\u00b0F for 25 minutes.",
       "source": "personal"
     },
     {
@@ -55,14 +147,46 @@
       "name": "Korean Beef Bowl and Steamed Broccoli",
       "category": "healthy",
       "ingredients": [
-        { "item": "lean ground beef", "quantity": 1, "unit": "lb" },
-        { "item": "garlic cloves", "quantity": 5, "unit": "whole" },
-        { "item": "fresh ginger", "quantity": 1, "unit": "tbsp" },
-        { "item": "toasted sesame oil", "quantity": 2, "unit": "tsp" },
-        { "item": "reduced-sodium soy sauce", "quantity": 0.5, "unit": "cup" },
-        { "item": "light brown sugar", "quantity": 0.33, "unit": "cup" },
-        { "item": "crushed red pepper", "quantity": 0.25, "unit": "tsp" },
-        { "item": "broccoli", "quantity": 1, "unit": "head" }
+        {
+          "item": "lean ground beef",
+          "quantity": 1,
+          "unit": "lb"
+        },
+        {
+          "item": "garlic cloves",
+          "quantity": 5,
+          "unit": "whole"
+        },
+        {
+          "item": "fresh ginger",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "toasted sesame oil",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "item": "reduced-sodium soy sauce",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "item": "light brown sugar",
+          "quantity": 0.33,
+          "unit": "cup"
+        },
+        {
+          "item": "crushed red pepper",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "item": "broccoli",
+          "quantity": 1,
+          "unit": "head"
+        }
       ],
       "instructions": "Brown beef in large skillet. Add garlic, ginger, sesame oil. Stir in soy sauce, brown sugar, red pepper. Cook until sauce absorbs, ~7 min. Serve over rice with steamed broccoli.",
       "source": "personal"
@@ -72,13 +196,41 @@
       "name": "Homemade Granola",
       "category": "healthy",
       "ingredients": [
-        { "item": "honey", "quantity": 0.5, "unit": "cup" },
-        { "item": "sunflower oil", "quantity": 4, "unit": "tbsp" },
-        { "item": "oats", "quantity": 3.33, "unit": "cups" },
-        { "item": "almonds", "quantity": 0.33, "unit": "cup" },
-        { "item": "walnuts", "quantity": 0.33, "unit": "cup" },
-        { "item": "cinnamon", "quantity": 1, "unit": "tsp" },
-        { "item": "dried apricots", "quantity": null, "unit": "handful" }
+        {
+          "item": "honey",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "item": "sunflower oil",
+          "quantity": 4,
+          "unit": "tbsp"
+        },
+        {
+          "item": "oats",
+          "quantity": 3.33,
+          "unit": "cups"
+        },
+        {
+          "item": "almonds",
+          "quantity": 0.33,
+          "unit": "cup"
+        },
+        {
+          "item": "walnuts",
+          "quantity": 0.33,
+          "unit": "cup"
+        },
+        {
+          "item": "cinnamon",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "dried apricots",
+          "quantity": null,
+          "unit": "handful"
+        }
       ],
       "instructions": "Heat honey and oil together until bubbling. Add oats, almonds, cinnamon. Stir well. Spread on baking sheets. Bake at 180C/350F for 20-25 min, stirring halfway. While hot, stir in apricots. Press down with spatula to clump. Cool.",
       "source": "Good Food magazine, March 2010"
@@ -88,16 +240,56 @@
       "name": "Cajun Chicken Wings Baked",
       "category": "everything_else",
       "ingredients": [
-        { "item": "chicken wings", "quantity": null, "unit": "lbs (as needed)" },
-        { "item": "kosher salt", "quantity": 1, "unit": "tsp per lb" },
-        { "item": "cornstarch", "quantity": 1, "unit": "tsp per lb" },
-        { "item": "baking powder", "quantity": 1, "unit": "tsp per lb" },
-        { "item": "lemon pepper seasoning", "quantity": null, "unit": "to taste" },
-        { "item": "butter", "quantity": 2, "unit": "sticks" },
-        { "item": "sriracha", "quantity": null, "unit": "equal parts with honey" },
-        { "item": "honey", "quantity": null, "unit": "equal parts with sriracha" },
-        { "item": "rice vinegar", "quantity": null, "unit": "drizzle" },
-        { "item": "sesame oil", "quantity": null, "unit": "few drops" }
+        {
+          "item": "chicken wings",
+          "quantity": null,
+          "unit": "lbs (as needed)"
+        },
+        {
+          "item": "kosher salt",
+          "quantity": 1,
+          "unit": "tsp per lb"
+        },
+        {
+          "item": "cornstarch",
+          "quantity": 1,
+          "unit": "tsp per lb"
+        },
+        {
+          "item": "baking powder",
+          "quantity": 1,
+          "unit": "tsp per lb"
+        },
+        {
+          "item": "lemon pepper seasoning",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "butter",
+          "quantity": 2,
+          "unit": "sticks"
+        },
+        {
+          "item": "sriracha",
+          "quantity": null,
+          "unit": "equal parts with honey"
+        },
+        {
+          "item": "honey",
+          "quantity": null,
+          "unit": "equal parts with sriracha"
+        },
+        {
+          "item": "rice vinegar",
+          "quantity": null,
+          "unit": "drizzle"
+        },
+        {
+          "item": "sesame oil",
+          "quantity": null,
+          "unit": "few drops"
+        }
       ],
       "instructions": "Toss wings in salt, cornstarch, baking powder. Dry in fridge overnight. Bake at 450F on upper center rack 20 min, flip, bake 15 more min. For sauce: clarify butter, strain. Toss wings in lemon pepper, oil. Sriracha honey sauce: equal parts honey + sriracha, dash rice vinegar, few drops sesame oil.",
       "source": "personal"
@@ -107,19 +299,63 @@
       "name": "Chicken and Veggie Fajitas",
       "category": "healthy",
       "ingredients": [
-        { "item": "chicken breast", "quantity": 1, "unit": "lb" },
-        { "item": "bell peppers", "quantity": 2, "unit": "whole" },
-        { "item": "onion", "quantity": 1, "unit": "whole" },
-        { "item": "serrano pepper", "quantity": 1, "unit": "whole" },
-        { "item": "tomatoes", "quantity": 2, "unit": "whole" },
-        { "item": "lime", "quantity": 1, "unit": "whole" },
-        { "item": "flour tortillas", "quantity": null, "unit": "pack" },
-        { "item": "avocado", "quantity": 1, "unit": "whole" },
-        { "item": "sour cream", "quantity": null, "unit": "to taste" },
-        { "item": "salsa", "quantity": null, "unit": "to taste" },
-        { "item": "fajita seasoning", "quantity": null, "unit": "to taste" }
+        {
+          "item": "chicken breast",
+          "quantity": 1,
+          "unit": "lb"
+        },
+        {
+          "item": "bell peppers",
+          "quantity": 2,
+          "unit": "whole"
+        },
+        {
+          "item": "onion",
+          "quantity": 1,
+          "unit": "whole"
+        },
+        {
+          "item": "serrano pepper",
+          "quantity": 1,
+          "unit": "whole"
+        },
+        {
+          "item": "tomatoes",
+          "quantity": 2,
+          "unit": "whole"
+        },
+        {
+          "item": "lime",
+          "quantity": 1,
+          "unit": "whole"
+        },
+        {
+          "item": "flour tortillas",
+          "quantity": null,
+          "unit": "pack"
+        },
+        {
+          "item": "avocado",
+          "quantity": 1,
+          "unit": "whole"
+        },
+        {
+          "item": "sour cream",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "salsa",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "fajita seasoning",
+          "quantity": null,
+          "unit": "to taste"
+        }
       ],
-      "instructions": "Season and cook chicken. Sauté peppers and onions. Serve in tortillas with all toppings.",
+      "instructions": "Season and cook chicken. Saut\u00e9 peppers and onions. Serve in tortillas with all toppings.",
       "source": "personal"
     },
     {
@@ -127,17 +363,61 @@
       "name": "Tandoori Chicken",
       "category": "indian",
       "ingredients": [
-        { "item": "chicken", "quantity": 1, "unit": "whole or pieces" },
-        { "item": "ginger garlic paste", "quantity": 2, "unit": "tbsp" },
-        { "item": "lemon or lime", "quantity": 1, "unit": "whole" },
-        { "item": "chili powder", "quantity": 1, "unit": "tsp" },
-        { "item": "salt", "quantity": null, "unit": "to taste" },
-        { "item": "hung yogurt", "quantity": 1, "unit": "cup" },
-        { "item": "tandoori masala", "quantity": 1, "unit": "tsp" },
-        { "item": "garam masala", "quantity": 1, "unit": "tsp" },
-        { "item": "kasuri methi", "quantity": 1, "unit": "tsp" },
-        { "item": "turmeric", "quantity": null, "unit": "pinch" },
-        { "item": "red chili powder", "quantity": null, "unit": "sprinkle" }
+        {
+          "item": "chicken",
+          "quantity": 1,
+          "unit": "whole or pieces"
+        },
+        {
+          "item": "ginger garlic paste",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "lemon or lime",
+          "quantity": 1,
+          "unit": "whole"
+        },
+        {
+          "item": "chili powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "salt",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "hung yogurt",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "item": "tandoori masala",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "garam masala",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "kasuri methi",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "turmeric",
+          "quantity": null,
+          "unit": "pinch"
+        },
+        {
+          "item": "red chili powder",
+          "quantity": null,
+          "unit": "sprinkle"
+        }
       ],
       "instructions": "Cut gashes in chicken. First marinade: ginger garlic paste, half lemon, chili powder, salt. Second marinade: hung yogurt, tandoori masala, garam masala, kasuri methi, turmeric, lemon, red chili powder, ginger garlic paste. Marinate and bake at 420F or grill on high.",
       "source": "personal"
@@ -147,18 +427,66 @@
       "name": "Chicken Piccata",
       "category": "everything_else",
       "ingredients": [
-        { "item": "chicken breast", "quantity": 2, "unit": "whole" },
-        { "item": "cayenne pepper", "quantity": null, "unit": "to taste" },
-        { "item": "salt", "quantity": null, "unit": "to taste" },
-        { "item": "black pepper", "quantity": null, "unit": "to taste" },
-        { "item": "all-purpose flour", "quantity": null, "unit": "for dredging" },
-        { "item": "butter", "quantity": 2, "unit": "tbsp" },
-        { "item": "onion or shallots", "quantity": 1, "unit": "whole" },
-        { "item": "garlic cloves", "quantity": 3, "unit": "whole" },
-        { "item": "white wine", "quantity": 0.5, "unit": "cup" },
-        { "item": "chicken stock", "quantity": 0.5, "unit": "cup" },
-        { "item": "capers", "quantity": null, "unit": "to taste" },
-        { "item": "lemon", "quantity": 1, "unit": "whole" }
+        {
+          "item": "chicken breast",
+          "quantity": 2,
+          "unit": "whole"
+        },
+        {
+          "item": "cayenne pepper",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "salt",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "black pepper",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "all-purpose flour",
+          "quantity": null,
+          "unit": "for dredging"
+        },
+        {
+          "item": "butter",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "onion or shallots",
+          "quantity": 1,
+          "unit": "whole"
+        },
+        {
+          "item": "garlic cloves",
+          "quantity": 3,
+          "unit": "whole"
+        },
+        {
+          "item": "white wine",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "item": "chicken stock",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "item": "capers",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "lemon",
+          "quantity": 1,
+          "unit": "whole"
+        }
       ],
       "instructions": "Pound chicken flat. Season with cayenne, salt, pepper. Dredge in flour. Cook in butter until browned. Set aside. Cook onions/shallots then garlic in same pan. Deglaze with white wine. Add chicken stock. Add capers, lemon juice, more butter. Return chicken to sauce.",
       "source": "personal"
@@ -168,15 +496,51 @@
       "name": "Soy-Ginger Glazed Chicken",
       "category": "everything_else",
       "ingredients": [
-        { "item": "chicken pieces (thighs/drumsticks/breasts)", "quantity": 3, "unit": "lbs" },
-        { "item": "soy sauce", "quantity": 0.5, "unit": "cup" },
-        { "item": "rice vinegar", "quantity": 0.5, "unit": "cup" },
-        { "item": "light brown sugar", "quantity": 0.33, "unit": "cup" },
-        { "item": "sesame oil", "quantity": 2, "unit": "tbsp" },
-        { "item": "garlic cloves", "quantity": 3, "unit": "whole" },
-        { "item": "fresh ginger", "quantity": 0.5, "unit": "inch piece" },
-        { "item": "black pepper", "quantity": 0.5, "unit": "tsp" },
-        { "item": "scallions", "quantity": 4, "unit": "whole" }
+        {
+          "item": "chicken pieces (thighs/drumsticks/breasts)",
+          "quantity": 3,
+          "unit": "lbs"
+        },
+        {
+          "item": "soy sauce",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "item": "rice vinegar",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "item": "light brown sugar",
+          "quantity": 0.33,
+          "unit": "cup"
+        },
+        {
+          "item": "sesame oil",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "garlic cloves",
+          "quantity": 3,
+          "unit": "whole"
+        },
+        {
+          "item": "fresh ginger",
+          "quantity": 0.5,
+          "unit": "inch piece"
+        },
+        {
+          "item": "black pepper",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "scallions",
+          "quantity": 4,
+          "unit": "whole"
+        }
       ],
       "instructions": "Combine all marinade ingredients. Add chicken and marinate at least 1 hour, preferably overnight. Grill on high 10-12 min per side. Reduce reserved marinade in saucepan by half. Serve chicken with reduced sauce, garnished with scallions.",
       "source": "cookbook"
@@ -186,16 +550,56 @@
       "name": "Gnocchi with Pesto",
       "category": "everything_else",
       "ingredients": [
-        { "item": "russet/Idaho potatoes", "quantity": 4, "unit": "large" },
-        { "item": "egg yolk", "quantity": 1, "unit": "whole" },
-        { "item": "all-purpose flour", "quantity": 1, "unit": "cup" },
-        { "item": "salt", "quantity": null, "unit": "to taste" },
-        { "item": "black pepper", "quantity": null, "unit": "to taste" },
-        { "item": "pine nuts", "quantity": 0.25, "unit": "cup" },
-        { "item": "fresh basil", "quantity": 1.5, "unit": "cups" },
-        { "item": "garlic cloves", "quantity": 3, "unit": "whole" },
-        { "item": "Parmesan cheese", "quantity": null, "unit": "grated, to taste" },
-        { "item": "olive oil", "quantity": null, "unit": "good amount" }
+        {
+          "item": "russet/Idaho potatoes",
+          "quantity": 4,
+          "unit": "large"
+        },
+        {
+          "item": "egg yolk",
+          "quantity": 1,
+          "unit": "whole"
+        },
+        {
+          "item": "all-purpose flour",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "item": "salt",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "black pepper",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "pine nuts",
+          "quantity": 0.25,
+          "unit": "cup"
+        },
+        {
+          "item": "fresh basil",
+          "quantity": 1.5,
+          "unit": "cups"
+        },
+        {
+          "item": "garlic cloves",
+          "quantity": 3,
+          "unit": "whole"
+        },
+        {
+          "item": "Parmesan cheese",
+          "quantity": null,
+          "unit": "grated, to taste"
+        },
+        {
+          "item": "olive oil",
+          "quantity": null,
+          "unit": "good amount"
+        }
       ],
       "instructions": "Bake potatoes at 375F for 1 hr. Remove skin, let steam out, refrigerate a couple hours. Rice or grate potatoes. Mix with egg yolk, sift flour over, fold into dough. Roll into logs, cut into gnocchi. Boil in salted water. Pesto: blend toasted pine nuts, basil, garlic, parm, olive oil, salt and pepper.",
       "source": "Binging with Babish"
@@ -205,21 +609,81 @@
       "name": "Coconut Cajun Shrimp",
       "category": "everything_else",
       "ingredients": [
-        { "item": "shrimp", "quantity": 1, "unit": "lb" },
-        { "item": "panko breadcrumbs", "quantity": 0.5, "unit": "cup" },
-        { "item": "shredded coconut", "quantity": 1, "unit": "cup" },
-        { "item": "all-purpose flour", "quantity": 1, "unit": "cup" },
-        { "item": "egg", "quantity": 1, "unit": "whole" },
-        { "item": "Mexican beer", "quantity": 0.5, "unit": "bottle" },
-        { "item": "baking powder", "quantity": 1.25, "unit": "tsp" },
-        { "item": "lime", "quantity": 0.5, "unit": "whole" },
-        { "item": "smoked paprika", "quantity": 2, "unit": "tsp" },
-        { "item": "dried thyme", "quantity": 1, "unit": "tsp" },
-        { "item": "salt", "quantity": 0.25, "unit": "tsp" },
-        { "item": "garlic powder", "quantity": 0.25, "unit": "tsp" },
-        { "item": "onion powder", "quantity": 0.25, "unit": "tsp" },
-        { "item": "cayenne pepper", "quantity": 0.125, "unit": "tsp" },
-        { "item": "oil", "quantity": null, "unit": "for frying" }
+        {
+          "item": "shrimp",
+          "quantity": 1,
+          "unit": "lb"
+        },
+        {
+          "item": "panko breadcrumbs",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "item": "shredded coconut",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "item": "all-purpose flour",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "item": "egg",
+          "quantity": 1,
+          "unit": "whole"
+        },
+        {
+          "item": "Mexican beer",
+          "quantity": 0.5,
+          "unit": "bottle"
+        },
+        {
+          "item": "baking powder",
+          "quantity": 1.25,
+          "unit": "tsp"
+        },
+        {
+          "item": "lime",
+          "quantity": 0.5,
+          "unit": "whole"
+        },
+        {
+          "item": "smoked paprika",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "item": "dried thyme",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "salt",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "item": "garlic powder",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "item": "onion powder",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "item": "cayenne pepper",
+          "quantity": 0.125,
+          "unit": "tsp"
+        },
+        {
+          "item": "oil",
+          "quantity": null,
+          "unit": "for frying"
+        }
       ],
       "instructions": "Coat shrimp in flour. Make batter with beer, lime, baking powder, tbsp flour, egg. Dip shrimp in batter then coat in panko+coconut mixture. Fry at 320-325F for 6-7 min until cooked through.",
       "source": "personal"
@@ -229,30 +693,126 @@
       "name": "Jamaican Beef Patty Filling",
       "category": "everything_else",
       "ingredients": [
-        { "item": "scallions", "quantity": 1.33, "unit": "cups" },
-        { "item": "white onion", "quantity": 0.67, "unit": "cup" },
-        { "item": "fresh thyme leaves", "quantity": 4, "unit": "tsp" },
-        { "item": "paprika", "quantity": 4, "unit": "tsp" },
-        { "item": "garlic powder", "quantity": 2, "unit": "tsp" },
-        { "item": "onion powder", "quantity": 2, "unit": "tsp" },
-        { "item": "ground allspice", "quantity": 2, "unit": "tsp" },
-        { "item": "garlic clove", "quantity": 1, "unit": "whole" },
-        { "item": "scotch bonnet or habanero pepper", "quantity": 1, "unit": "whole" },
-        { "item": "fresh ginger", "quantity": 0.75, "unit": "inch piece" },
-        { "item": "olive oil", "quantity": 2, "unit": "tsp" },
-        { "item": "ground beef", "quantity": 2, "unit": "lbs" },
-        { "item": "fresh breadcrumbs", "quantity": 0.67, "unit": "cup" },
-        { "item": "beef stock", "quantity": 0.67, "unit": "cup" },
-        { "item": "browning (burnt brown sugar)", "quantity": 2, "unit": "tbsp" },
-        { "item": "kosher salt", "quantity": 2, "unit": "tsp" },
-        { "item": "black pepper", "quantity": 0.5, "unit": "tsp" },
-        { "item": "instant unflavored gelatin", "quantity": 4.75, "unit": "tsp" },
-        { "item": "pastry dough", "quantity": 1, "unit": "batch" },
-        { "item": "coconut milk", "quantity": 0.5, "unit": "cup" },
-        { "item": "sour cream", "quantity": null, "unit": "for sauce" },
-        { "item": "lemon or lime", "quantity": 0.5, "unit": "whole" },
-        { "item": "shallots", "quantity": 1, "unit": "whole" },
-        { "item": "jerk seasoning", "quantity": 1, "unit": "tbsp" }
+        {
+          "item": "scallions",
+          "quantity": 1.33,
+          "unit": "cups"
+        },
+        {
+          "item": "white onion",
+          "quantity": 0.67,
+          "unit": "cup"
+        },
+        {
+          "item": "fresh thyme leaves",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "item": "paprika",
+          "quantity": 4,
+          "unit": "tsp"
+        },
+        {
+          "item": "garlic powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "item": "onion powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "item": "ground allspice",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "item": "garlic clove",
+          "quantity": 1,
+          "unit": "whole"
+        },
+        {
+          "item": "scotch bonnet or habanero pepper",
+          "quantity": 1,
+          "unit": "whole"
+        },
+        {
+          "item": "fresh ginger",
+          "quantity": 0.75,
+          "unit": "inch piece"
+        },
+        {
+          "item": "olive oil",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "item": "ground beef",
+          "quantity": 2,
+          "unit": "lbs"
+        },
+        {
+          "item": "fresh breadcrumbs",
+          "quantity": 0.67,
+          "unit": "cup"
+        },
+        {
+          "item": "beef stock",
+          "quantity": 0.67,
+          "unit": "cup"
+        },
+        {
+          "item": "browning (burnt brown sugar)",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "kosher salt",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "item": "black pepper",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "instant unflavored gelatin",
+          "quantity": 4.75,
+          "unit": "tsp"
+        },
+        {
+          "item": "pastry dough",
+          "quantity": 1,
+          "unit": "batch"
+        },
+        {
+          "item": "coconut milk",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "item": "sour cream",
+          "quantity": null,
+          "unit": "for sauce"
+        },
+        {
+          "item": "lemon or lime",
+          "quantity": 0.5,
+          "unit": "whole"
+        },
+        {
+          "item": "shallots",
+          "quantity": 1,
+          "unit": "whole"
+        },
+        {
+          "item": "jerk seasoning",
+          "quantity": 1,
+          "unit": "tbsp"
+        }
       ],
       "instructions": "Puree scallions, white onion, thyme, paprika, garlic powder, onion powder, allspice, garlic clove, scotch bonnet, ginger. Cook puree in olive oil. Add beef and brown. Add breadcrumbs, beef stock, browning, gelatin. Cook until thick ~25 min. Fill pastry dough and bake. Sauce: coconut milk, sour cream, lemon juice, shallots, thyme, jerk seasoning.",
       "source": "personal"
@@ -262,20 +822,76 @@
       "name": "Better Keema (Turkey or Lamb)",
       "category": "indian",
       "ingredients": [
-        { "item": "ground turkey or lamb", "quantity": 500, "unit": "g" },
-        { "item": "onion", "quantity": 3, "unit": "medium" },
-        { "item": "tomatoes", "quantity": 2, "unit": "whole" },
-        { "item": "ginger garlic paste", "quantity": 1.5, "unit": "tbsp" },
-        { "item": "green cardamom pods", "quantity": 4, "unit": "whole" },
-        { "item": "turmeric", "quantity": 0.5, "unit": "tsp" },
-        { "item": "chili powder", "quantity": 2, "unit": "tsp" },
-        { "item": "coriander powder", "quantity": 1.5, "unit": "tsp" },
-        { "item": "cumin powder", "quantity": 0.5, "unit": "tsp" },
-        { "item": "garam masala", "quantity": 0.5, "unit": "tsp" },
-        { "item": "kasuri methi", "quantity": 1, "unit": "tsp" },
-        { "item": "Thai chillies", "quantity": 3, "unit": "whole" },
-        { "item": "cilantro", "quantity": null, "unit": "for topping" },
-        { "item": "vegetable oil", "quantity": 3, "unit": "tbsp" }
+        {
+          "item": "ground turkey or lamb",
+          "quantity": 500,
+          "unit": "g"
+        },
+        {
+          "item": "onion",
+          "quantity": 3,
+          "unit": "medium"
+        },
+        {
+          "item": "tomatoes",
+          "quantity": 2,
+          "unit": "whole"
+        },
+        {
+          "item": "ginger garlic paste",
+          "quantity": 1.5,
+          "unit": "tbsp"
+        },
+        {
+          "item": "green cardamom pods",
+          "quantity": 4,
+          "unit": "whole"
+        },
+        {
+          "item": "turmeric",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "chili powder",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "item": "coriander powder",
+          "quantity": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "cumin powder",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "garam masala",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "kasuri methi",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "Thai chillies",
+          "quantity": 3,
+          "unit": "whole"
+        },
+        {
+          "item": "cilantro",
+          "quantity": null,
+          "unit": "for topping"
+        },
+        {
+          "item": "vegetable oil",
+          "quantity": 3,
+          "unit": "tbsp"
+        }
       ],
       "instructions": "Cook onions in oil until golden brown. Add ginger garlic paste, tomato puree, chillies. Add spices and cook until oil separates. Add meat, cook on med-high. Add cardamom, some water. Finish with garam masala and kasuri methi.",
       "source": "personal"
@@ -285,18 +901,66 @@
       "name": "Meatball",
       "category": "everything_else",
       "ingredients": [
-        { "item": "ground beef", "quantity": 0.5, "unit": "lb" },
-        { "item": "ground pork", "quantity": 0.25, "unit": "lb" },
-        { "item": "ground veal", "quantity": 0.25, "unit": "lb" },
-        { "item": "fresh parsley", "quantity": null, "unit": "handful" },
-        { "item": "Parmesan cheese", "quantity": 0.25, "unit": "cup" },
-        { "item": "golden onion", "quantity": 1, "unit": "medium" },
-        { "item": "garlic cloves", "quantity": 2, "unit": "whole" },
-        { "item": "extra virgin olive oil", "quantity": null, "unit": "for cooking" },
-        { "item": "chili flakes", "quantity": null, "unit": "to taste" },
-        { "item": "whole milk", "quantity": 3, "unit": "tbsp" },
-        { "item": "breadcrumbs", "quantity": 0.5, "unit": "cup" },
-        { "item": "salt", "quantity": null, "unit": "to taste" }
+        {
+          "item": "ground beef",
+          "quantity": 0.5,
+          "unit": "lb"
+        },
+        {
+          "item": "ground pork",
+          "quantity": 0.25,
+          "unit": "lb"
+        },
+        {
+          "item": "ground veal",
+          "quantity": 0.25,
+          "unit": "lb"
+        },
+        {
+          "item": "fresh parsley",
+          "quantity": null,
+          "unit": "handful"
+        },
+        {
+          "item": "Parmesan cheese",
+          "quantity": 0.25,
+          "unit": "cup"
+        },
+        {
+          "item": "golden onion",
+          "quantity": 1,
+          "unit": "medium"
+        },
+        {
+          "item": "garlic cloves",
+          "quantity": 2,
+          "unit": "whole"
+        },
+        {
+          "item": "extra virgin olive oil",
+          "quantity": null,
+          "unit": "for cooking"
+        },
+        {
+          "item": "chili flakes",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "whole milk",
+          "quantity": 3,
+          "unit": "tbsp"
+        },
+        {
+          "item": "breadcrumbs",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "item": "salt",
+          "quantity": null,
+          "unit": "to taste"
+        }
       ],
       "instructions": "Finely chop onion and slice garlic. Cook in EVOO on low-medium heat. Salt the meats. Add chili flakes to onion-garlic mixture. Mix milk into breadcrumbs. Add onion, garlic, and soaked breadcrumbs into meat. Mix and form into balls.",
       "source": "personal"
@@ -306,24 +970,88 @@
       "name": "Fish Tacos with Tomatillo Sauce and Refried Black Beans",
       "category": "healthy",
       "ingredients": [
-        { "item": "mahi mahi", "quantity": 1, "unit": "lb" },
-        { "item": "dried black beans", "quantity": 16, "unit": "oz" },
-        { "item": "tomatillos", "quantity": 11, "unit": "whole" },
-        { "item": "onion", "quantity": 1, "unit": "whole" },
-        { "item": "cilantro", "quantity": null, "unit": "handful" },
-        { "item": "jalapeño", "quantity": 0.5, "unit": "whole" },
-        { "item": "lime", "quantity": 2, "unit": "whole" },
-        { "item": "garlic cloves", "quantity": 2, "unit": "whole" },
-        { "item": "olive oil", "quantity": null, "unit": "to coat" },
-        { "item": "cumin", "quantity": 1, "unit": "tsp" },
-        { "item": "paprika", "quantity": 1, "unit": "tsp" },
-        { "item": "oregano", "quantity": 1, "unit": "tsp" },
-        { "item": "cayenne pepper", "quantity": null, "unit": "to taste" },
-        { "item": "salt", "quantity": null, "unit": "to taste" },
-        { "item": "black pepper", "quantity": null, "unit": "to taste" },
-        { "item": "masa harina", "quantity": 2, "unit": "cups" }
+        {
+          "item": "mahi mahi",
+          "quantity": 1,
+          "unit": "lb"
+        },
+        {
+          "item": "dried black beans",
+          "quantity": 16,
+          "unit": "oz"
+        },
+        {
+          "item": "tomatillos",
+          "quantity": 11,
+          "unit": "whole"
+        },
+        {
+          "item": "onion",
+          "quantity": 1,
+          "unit": "whole"
+        },
+        {
+          "item": "cilantro",
+          "quantity": null,
+          "unit": "handful"
+        },
+        {
+          "item": "jalape\u00f1o",
+          "quantity": 0.5,
+          "unit": "whole"
+        },
+        {
+          "item": "lime",
+          "quantity": 2,
+          "unit": "whole"
+        },
+        {
+          "item": "garlic cloves",
+          "quantity": 2,
+          "unit": "whole"
+        },
+        {
+          "item": "olive oil",
+          "quantity": null,
+          "unit": "to coat"
+        },
+        {
+          "item": "cumin",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "paprika",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "oregano",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "cayenne pepper",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "salt",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "black pepper",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "masa harina",
+          "quantity": 2,
+          "unit": "cups"
+        }
       ],
-      "instructions": "Soak beans in boiling water 1.5 hrs. Roast tomatillos under broiler, blend with onion, cilantro, jalapeño, lime, salt. Marinate mahi mahi in salt, pepper, lime, olive oil, cumin, paprika, oregano, cayenne. Sweat onion, add garlic, add beans, simmer until creamy, mash. Sear fish skin-side up then flip and finish in oven. Make tortillas from masa harina + water.",
+      "instructions": "Soak beans in boiling water 1.5 hrs. Roast tomatillos under broiler, blend with onion, cilantro, jalape\u00f1o, lime, salt. Marinate mahi mahi in salt, pepper, lime, olive oil, cumin, paprika, oregano, cayenne. Sweat onion, add garlic, add beans, simmer until creamy, mash. Sear fish skin-side up then flip and finish in oven. Make tortillas from masa harina + water.",
       "source": "personal"
     },
     {
@@ -331,15 +1059,51 @@
       "name": "Fettuccine Sauce",
       "category": "everything_else",
       "ingredients": [
-        { "item": "fettuccine pasta", "quantity": 1, "unit": "lb" },
-        { "item": "heavy cream", "quantity": 2, "unit": "cups" },
-        { "item": "onion", "quantity": 0.25, "unit": "cup" },
-        { "item": "garlic cloves", "quantity": 2, "unit": "whole" },
-        { "item": "nutmeg", "quantity": null, "unit": "pinch" },
-        { "item": "egg yolks", "quantity": 2, "unit": "whole" },
-        { "item": "Parmesan cheese", "quantity": 0.5, "unit": "cup" },
-        { "item": "butter", "quantity": 1, "unit": "stick" },
-        { "item": "olive oil", "quantity": null, "unit": "for cooking" }
+        {
+          "item": "fettuccine pasta",
+          "quantity": 1,
+          "unit": "lb"
+        },
+        {
+          "item": "heavy cream",
+          "quantity": 2,
+          "unit": "cups"
+        },
+        {
+          "item": "onion",
+          "quantity": 0.25,
+          "unit": "cup"
+        },
+        {
+          "item": "garlic cloves",
+          "quantity": 2,
+          "unit": "whole"
+        },
+        {
+          "item": "nutmeg",
+          "quantity": null,
+          "unit": "pinch"
+        },
+        {
+          "item": "egg yolks",
+          "quantity": 2,
+          "unit": "whole"
+        },
+        {
+          "item": "Parmesan cheese",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "item": "butter",
+          "quantity": 1,
+          "unit": "stick"
+        },
+        {
+          "item": "olive oil",
+          "quantity": null,
+          "unit": "for cooking"
+        }
       ],
       "instructions": "Cook onion and garlic in olive oil. Add cream, nutmeg, butter. Temper egg yolks in and finish with Parmesan. Toss with cooked pasta.",
       "source": "personal"
@@ -349,20 +1113,76 @@
       "name": "Sticky Pork Ribs in Oven",
       "category": "everything_else",
       "ingredients": [
-        { "item": "pork ribs", "quantity": 1, "unit": "rack" },
-        { "item": "olive oil", "quantity": null, "unit": "to coat" },
-        { "item": "fresh ginger", "quantity": null, "unit": "few slices" },
-        { "item": "garlic cloves", "quantity": 4, "unit": "whole" },
-        { "item": "chili flakes", "quantity": null, "unit": "to taste" },
-        { "item": "crushed black pepper", "quantity": null, "unit": "to taste" },
-        { "item": "honey", "quantity": null, "unit": "drizzle" },
-        { "item": "soy sauce", "quantity": null, "unit": "good amount" },
-        { "item": "vinegar", "quantity": null, "unit": "few dashes" },
-        { "item": "dry sherry", "quantity": 1.5, "unit": "cups" },
-        { "item": "spring onion", "quantity": null, "unit": "handful" },
-        { "item": "chicken stock", "quantity": 1.5, "unit": "cups" },
-        { "item": "star anise", "quantity": 2, "unit": "whole" },
-        { "item": "salt", "quantity": null, "unit": "to taste" }
+        {
+          "item": "pork ribs",
+          "quantity": 1,
+          "unit": "rack"
+        },
+        {
+          "item": "olive oil",
+          "quantity": null,
+          "unit": "to coat"
+        },
+        {
+          "item": "fresh ginger",
+          "quantity": null,
+          "unit": "few slices"
+        },
+        {
+          "item": "garlic cloves",
+          "quantity": 4,
+          "unit": "whole"
+        },
+        {
+          "item": "chili flakes",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "crushed black pepper",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "honey",
+          "quantity": null,
+          "unit": "drizzle"
+        },
+        {
+          "item": "soy sauce",
+          "quantity": null,
+          "unit": "good amount"
+        },
+        {
+          "item": "vinegar",
+          "quantity": null,
+          "unit": "few dashes"
+        },
+        {
+          "item": "dry sherry",
+          "quantity": 1.5,
+          "unit": "cups"
+        },
+        {
+          "item": "spring onion",
+          "quantity": null,
+          "unit": "handful"
+        },
+        {
+          "item": "chicken stock",
+          "quantity": 1.5,
+          "unit": "cups"
+        },
+        {
+          "item": "star anise",
+          "quantity": 2,
+          "unit": "whole"
+        },
+        {
+          "item": "salt",
+          "quantity": null,
+          "unit": "to taste"
+        }
       ],
       "instructions": "Salt and pepper ribs. Sear in olive oil. Add ginger, garlic, chili flakes, pepper. Drizzle honey and soy sauce over ribs. Add vinegar, sherry. Bring to boil. Add spring onion and chicken stock. Boil briefly. Bake at 350F 30 min, flip, 30 more min. Add star anise.",
       "source": "personal"
@@ -372,14 +1192,46 @@
       "name": "Chocolate Lava Cake",
       "category": "everything_else",
       "ingredients": [
-        { "item": "dark chocolate", "quantity": 14, "unit": "oz" },
-        { "item": "heavy cream", "quantity": 0.5, "unit": "cup" },
-        { "item": "butter", "quantity": 12, "unit": "tbsp" },
-        { "item": "eggs", "quantity": 6, "unit": "whole" },
-        { "item": "light brown sugar", "quantity": 0.5, "unit": "cup" },
-        { "item": "vanilla extract", "quantity": 1, "unit": "tsp" },
-        { "item": "all-purpose flour", "quantity": 6, "unit": "tbsp" },
-        { "item": "granulated sugar", "quantity": null, "unit": "for greasing ramekins" }
+        {
+          "item": "dark chocolate",
+          "quantity": 14,
+          "unit": "oz"
+        },
+        {
+          "item": "heavy cream",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "item": "butter",
+          "quantity": 12,
+          "unit": "tbsp"
+        },
+        {
+          "item": "eggs",
+          "quantity": 6,
+          "unit": "whole"
+        },
+        {
+          "item": "light brown sugar",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "item": "vanilla extract",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "all-purpose flour",
+          "quantity": 6,
+          "unit": "tbsp"
+        },
+        {
+          "item": "granulated sugar",
+          "quantity": null,
+          "unit": "for greasing ramekins"
+        }
       ],
       "instructions": "Ganache: melt 4oz chocolate in double boiler, drizzle in heavy cream. Freeze 2+ hrs. Melt remaining chocolate with butter. Whip eggs and brown sugar until light and frothy. Add vanilla. Slowly add chocolate mixture. Fold in flour. Grease ramekins with butter and sugar. Fill halfway, add ganache scoop, top with more batter. Bake at 425F for 11 min.",
       "source": "Binging with Babish"
@@ -389,16 +1241,56 @@
       "name": "Hawaiian Burger",
       "category": "everything_else",
       "ingredients": [
-        { "item": "ground beef", "quantity": 0.5, "unit": "lb" },
-        { "item": "ground pork", "quantity": 0.5, "unit": "lb" },
-        { "item": "egg", "quantity": 1, "unit": "whole" },
-        { "item": "sweet bread breadcrumbs", "quantity": null, "unit": "handful" },
-        { "item": "mayonnaise", "quantity": null, "unit": "to taste" },
-        { "item": "celery", "quantity": 1, "unit": "stalk" },
-        { "item": "onion", "quantity": 1, "unit": "whole (pureed)" },
-        { "item": "celery salt", "quantity": null, "unit": "pinch" },
-        { "item": "salt", "quantity": null, "unit": "to taste" },
-        { "item": "black pepper", "quantity": null, "unit": "to taste" }
+        {
+          "item": "ground beef",
+          "quantity": 0.5,
+          "unit": "lb"
+        },
+        {
+          "item": "ground pork",
+          "quantity": 0.5,
+          "unit": "lb"
+        },
+        {
+          "item": "egg",
+          "quantity": 1,
+          "unit": "whole"
+        },
+        {
+          "item": "sweet bread breadcrumbs",
+          "quantity": null,
+          "unit": "handful"
+        },
+        {
+          "item": "mayonnaise",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "celery",
+          "quantity": 1,
+          "unit": "stalk"
+        },
+        {
+          "item": "onion",
+          "quantity": 1,
+          "unit": "whole (pureed)"
+        },
+        {
+          "item": "celery salt",
+          "quantity": null,
+          "unit": "pinch"
+        },
+        {
+          "item": "salt",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "black pepper",
+          "quantity": null,
+          "unit": "to taste"
+        }
       ],
       "instructions": "Mix all ingredients together. Form into patties. Grill or cook as desired.",
       "source": "Diners Drive-Ins and Dives"
@@ -408,11 +1300,31 @@
       "name": "Overnight Oats",
       "category": "healthy",
       "ingredients": [
-        { "item": "oats", "quantity": 1, "unit": "cup" },
-        { "item": "milk", "quantity": 1, "unit": "cup" },
-        { "item": "yogurt", "quantity": null, "unit": "optional" },
-        { "item": "fruit", "quantity": null, "unit": "any, to taste" },
-        { "item": "protein powder", "quantity": null, "unit": "optional" }
+        {
+          "item": "oats",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "item": "milk",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "item": "yogurt",
+          "quantity": null,
+          "unit": "optional"
+        },
+        {
+          "item": "fruit",
+          "quantity": null,
+          "unit": "any, to taste"
+        },
+        {
+          "item": "protein powder",
+          "quantity": null,
+          "unit": "optional"
+        }
       ],
       "instructions": "Combine 1 part oats with 1 part milk. Add yogurt, fruit, and protein powder if desired. Refrigerate overnight.",
       "source": "personal"
@@ -422,22 +1334,78 @@
       "name": "Mom's Chicken Curry",
       "category": "indian",
       "ingredients": [
-        { "item": "chicken", "quantity": 3, "unit": "lbs" },
-        { "item": "onion", "quantity": 3, "unit": "large handfuls chopped" },
-        { "item": "curry leaves", "quantity": null, "unit": "good amount" },
-        { "item": "chili powder", "quantity": null, "unit": "good amount" },
-        { "item": "curry powder", "quantity": null, "unit": "good amount" },
-        { "item": "garlic cloves", "quantity": 12, "unit": "whole" },
-        { "item": "ginger root", "quantity": null, "unit": "big palm full" },
-        { "item": "jalapeños", "quantity": 2, "unit": "whole" },
-        { "item": "tomatoes", "quantity": null, "unit": "same amount as onions" },
-        { "item": "salt", "quantity": null, "unit": "to taste" },
-        { "item": "oil", "quantity": null, "unit": "as needed" },
-        { "item": "garam masala", "quantity": null, "unit": "same as chili/curry powder" },
-        { "item": "cilantro", "quantity": null, "unit": "to taste" },
-        { "item": "coconut milk", "quantity": 1, "unit": "can" }
+        {
+          "item": "chicken",
+          "quantity": 3,
+          "unit": "lbs"
+        },
+        {
+          "item": "onion",
+          "quantity": 3,
+          "unit": "large handfuls chopped"
+        },
+        {
+          "item": "curry leaves",
+          "quantity": null,
+          "unit": "good amount"
+        },
+        {
+          "item": "chili powder",
+          "quantity": null,
+          "unit": "good amount"
+        },
+        {
+          "item": "curry powder",
+          "quantity": null,
+          "unit": "good amount"
+        },
+        {
+          "item": "garlic cloves",
+          "quantity": 12,
+          "unit": "whole"
+        },
+        {
+          "item": "ginger root",
+          "quantity": null,
+          "unit": "big palm full"
+        },
+        {
+          "item": "jalape\u00f1os",
+          "quantity": 2,
+          "unit": "whole"
+        },
+        {
+          "item": "tomatoes",
+          "quantity": null,
+          "unit": "same amount as onions"
+        },
+        {
+          "item": "salt",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "oil",
+          "quantity": null,
+          "unit": "as needed"
+        },
+        {
+          "item": "garam masala",
+          "quantity": null,
+          "unit": "same as chili/curry powder"
+        },
+        {
+          "item": "cilantro",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "coconut milk",
+          "quantity": 1,
+          "unit": "can"
+        }
       ],
-      "instructions": "Cook onions on med/high with curry leaves, chili powder, curry powder. Blend garlic, ginger, jalapeños with a little water. Pour blend into onions, add same amount of tomatoes, add salt. Add garam masala. Add chicken with salt. Stir in cilantro. When almost done add coconut milk.",
+      "instructions": "Cook onions on med/high with curry leaves, chili powder, curry powder. Blend garlic, ginger, jalape\u00f1os with a little water. Pour blend into onions, add same amount of tomatoes, add salt. Add garam masala. Add chicken with salt. Stir in cilantro. When almost done add coconut milk.",
       "source": "personal"
     },
     {
@@ -445,21 +1413,73 @@
       "name": "Chicken Pulao (Weeknight Fancy Chicken and Rice)",
       "category": "indian",
       "ingredients": [
-        { "item": "ghee", "quantity": 0.25, "unit": "cup" },
-        { "item": "yellow onion", "quantity": 1, "unit": "large" },
-        { "item": "green cardamom pods", "quantity": 6, "unit": "whole" },
-        { "item": "star anise", "quantity": 3, "unit": "whole" },
-        { "item": "kosher salt", "quantity": 1.25, "unit": "tsp" },
-        { "item": "garlic cloves", "quantity": 6, "unit": "whole" },
-        { "item": "turmeric powder", "quantity": 1.5, "unit": "tsp" },
-        { "item": "boneless skinless chicken breasts", "quantity": 1, "unit": "lb" },
-        { "item": "low-sodium chicken stock", "quantity": 2.25, "unit": "cups" },
-        { "item": "basmati rice", "quantity": 1.5, "unit": "cups" },
-        { "item": "dried apricots", "quantity": 0.25, "unit": "cup" },
-        { "item": "sliced natural almonds", "quantity": 0.25, "unit": "cup" },
-        { "item": "cilantro leaves", "quantity": 0.25, "unit": "cup" }
+        {
+          "item": "ghee",
+          "quantity": 0.25,
+          "unit": "cup"
+        },
+        {
+          "item": "yellow onion",
+          "quantity": 1,
+          "unit": "large"
+        },
+        {
+          "item": "green cardamom pods",
+          "quantity": 6,
+          "unit": "whole"
+        },
+        {
+          "item": "star anise",
+          "quantity": 3,
+          "unit": "whole"
+        },
+        {
+          "item": "kosher salt",
+          "quantity": 1.25,
+          "unit": "tsp"
+        },
+        {
+          "item": "garlic cloves",
+          "quantity": 6,
+          "unit": "whole"
+        },
+        {
+          "item": "turmeric powder",
+          "quantity": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "boneless skinless chicken breasts",
+          "quantity": 1,
+          "unit": "lb"
+        },
+        {
+          "item": "low-sodium chicken stock",
+          "quantity": 2.25,
+          "unit": "cups"
+        },
+        {
+          "item": "basmati rice",
+          "quantity": 1.5,
+          "unit": "cups"
+        },
+        {
+          "item": "dried apricots",
+          "quantity": 0.25,
+          "unit": "cup"
+        },
+        {
+          "item": "sliced natural almonds",
+          "quantity": 0.25,
+          "unit": "cup"
+        },
+        {
+          "item": "cilantro leaves",
+          "quantity": 0.25,
+          "unit": "cup"
+        }
       ],
-      "instructions": "Melt ghee on med-high. Cook onion, cardamom, star anise, ¼ tsp salt until deep golden, 8-10 min. Add garlic and turmeric, stir 2 min. Add chicken, cook 4 min. Add stock and remaining salt, bring to boil. Add rice, cover, simmer 12 min. Remove from heat, stand 12 min. Fluff, remove pods/anise. Garnish with apricots, almonds, cilantro.",
+      "instructions": "Melt ghee on med-high. Cook onion, cardamom, star anise, \u00bc tsp salt until deep golden, 8-10 min. Add garlic and turmeric, stir 2 min. Add chicken, cook 4 min. Add stock and remaining salt, bring to boil. Add rice, cover, simmer 12 min. Remove from heat, stand 12 min. Fluff, remove pods/anise. Garnish with apricots, almonds, cilantro.",
       "source": "cookbook p.177"
     },
     {
@@ -467,19 +1487,63 @@
       "name": "Slow Cooker Eggplant Parm",
       "category": "everything_else",
       "ingredients": [
-        { "item": "large eggplant", "quantity": 2, "unit": "whole" },
-        { "item": "eggs", "quantity": 2, "unit": "whole" },
-        { "item": "panko breadcrumbs", "quantity": 1, "unit": "cup" },
-        { "item": "garlic powder", "quantity": 1, "unit": "tsp" },
-        { "item": "Italian seasoning", "quantity": 1, "unit": "tsp" },
-        { "item": "marinara sauce", "quantity": 2, "unit": "cups" },
-        { "item": "mozzarella cheese", "quantity": 12, "unit": "oz" },
-        { "item": "Parmesan cheese", "quantity": 0.5, "unit": "cup" },
-        { "item": "fresh basil", "quantity": null, "unit": "for garnish" },
-        { "item": "kosher salt", "quantity": null, "unit": "to taste" },
-        { "item": "black pepper", "quantity": null, "unit": "to taste" }
+        {
+          "item": "large eggplant",
+          "quantity": 2,
+          "unit": "whole"
+        },
+        {
+          "item": "eggs",
+          "quantity": 2,
+          "unit": "whole"
+        },
+        {
+          "item": "panko breadcrumbs",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "item": "garlic powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "Italian seasoning",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "marinara sauce",
+          "quantity": 2,
+          "unit": "cups"
+        },
+        {
+          "item": "mozzarella cheese",
+          "quantity": 12,
+          "unit": "oz"
+        },
+        {
+          "item": "Parmesan cheese",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "item": "fresh basil",
+          "quantity": null,
+          "unit": "for garnish"
+        },
+        {
+          "item": "kosher salt",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "black pepper",
+          "quantity": null,
+          "unit": "to taste"
+        }
       ],
-      "instructions": "Salt eggplant slices on paper towel, let sit 30 min, pat dry. Spread ⅓ marinara in slow cooker. Whisk eggs. Mix panko, garlic powder, Italian seasoning, salt and pepper. Dip eggplant in egg, then breadcrumbs. Layer in slow cooker with sauce and mozzarella, repeat 2 more times. Cook on high 4-5 hrs. Finish with Parmesan and basil.",
+      "instructions": "Salt eggplant slices on paper towel, let sit 30 min, pat dry. Spread \u2153 marinara in slow cooker. Whisk eggs. Mix panko, garlic powder, Italian seasoning, salt and pepper. Dip eggplant in egg, then breadcrumbs. Layer in slow cooker with sauce and mozzarella, repeat 2 more times. Cook on high 4-5 hrs. Finish with Parmesan and basil.",
       "source": "Delish"
     },
     {
@@ -487,17 +1551,61 @@
       "name": "Mediterranean Roast Chicken",
       "category": "everything_else",
       "ingredients": [
-        { "item": "whole chicken", "quantity": 3.5, "unit": "lbs" },
-        { "item": "extra virgin olive oil", "quantity": 0.33, "unit": "cup" },
-        { "item": "lemons", "quantity": 2, "unit": "whole" },
-        { "item": "dry oregano", "quantity": 1, "unit": "tbsp" },
-        { "item": "fresh thyme", "quantity": 1, "unit": "tbsp" },
-        { "item": "coriander", "quantity": 1, "unit": "tsp" },
-        { "item": "paprika", "quantity": 1, "unit": "tsp" },
-        { "item": "cumin", "quantity": 0.5, "unit": "tsp" },
-        { "item": "black pepper", "quantity": 0.5, "unit": "tsp" },
-        { "item": "cayenne pepper", "quantity": 0.5, "unit": "tsp" },
-        { "item": "garlic cloves", "quantity": 12, "unit": "whole" }
+        {
+          "item": "whole chicken",
+          "quantity": 3.5,
+          "unit": "lbs"
+        },
+        {
+          "item": "extra virgin olive oil",
+          "quantity": 0.33,
+          "unit": "cup"
+        },
+        {
+          "item": "lemons",
+          "quantity": 2,
+          "unit": "whole"
+        },
+        {
+          "item": "dry oregano",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "fresh thyme",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "coriander",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "paprika",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "cumin",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "black pepper",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "cayenne pepper",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "garlic cloves",
+          "quantity": 12,
+          "unit": "whole"
+        }
       ],
       "instructions": "Mix all marinade ingredients. Rub over whole chicken. Marinate and roast.",
       "source": "The Mediterranean Dish"
@@ -507,20 +1615,76 @@
       "name": "Mojo Pork (Chef Show Marinade)",
       "category": "everything_else",
       "ingredients": [
-        { "item": "pork shoulder", "quantity": 6, "unit": "lbs" },
-        { "item": "olive oil", "quantity": 0.67, "unit": "cup" },
-        { "item": "cilantro", "quantity": 0.67, "unit": "cup" },
-        { "item": "fresh mint leaves", "quantity": 4, "unit": "tbsp" },
-        { "item": "orange juice", "quantity": 4.5, "unit": "cups" },
-        { "item": "fresh lime juice", "quantity": 0.5, "unit": "cup" },
-        { "item": "garlic cloves", "quantity": 7, "unit": "whole" },
-        { "item": "orange peel", "quantity": 1.5, "unit": "tbsp grated" },
-        { "item": "fresh oregano", "quantity": 2, "unit": "tsp" },
-        { "item": "ground cumin", "quantity": 1, "unit": "tsp" },
-        { "item": "black pepper", "quantity": 0.67, "unit": "tsp" },
-        { "item": "fine sea salt", "quantity": 0.67, "unit": "tsp" },
-        { "item": "rice vinegar", "quantity": 0.5, "unit": "cup" },
-        { "item": "spiced rum", "quantity": 0.5, "unit": "cup" }
+        {
+          "item": "pork shoulder",
+          "quantity": 6,
+          "unit": "lbs"
+        },
+        {
+          "item": "olive oil",
+          "quantity": 0.67,
+          "unit": "cup"
+        },
+        {
+          "item": "cilantro",
+          "quantity": 0.67,
+          "unit": "cup"
+        },
+        {
+          "item": "fresh mint leaves",
+          "quantity": 4,
+          "unit": "tbsp"
+        },
+        {
+          "item": "orange juice",
+          "quantity": 4.5,
+          "unit": "cups"
+        },
+        {
+          "item": "fresh lime juice",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "item": "garlic cloves",
+          "quantity": 7,
+          "unit": "whole"
+        },
+        {
+          "item": "orange peel",
+          "quantity": 1.5,
+          "unit": "tbsp grated"
+        },
+        {
+          "item": "fresh oregano",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "item": "ground cumin",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "black pepper",
+          "quantity": 0.67,
+          "unit": "tsp"
+        },
+        {
+          "item": "fine sea salt",
+          "quantity": 0.67,
+          "unit": "tsp"
+        },
+        {
+          "item": "rice vinegar",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "item": "spiced rum",
+          "quantity": 0.5,
+          "unit": "cup"
+        }
       ],
       "instructions": "Brine pork in OJ, water, rice vinegar, rum. Marinate with mojo marinade. Roast low and slow.",
       "source": "The Chef Show (thechefshow.com)"
@@ -530,24 +1694,96 @@
       "name": "Pati's Chicken Curry",
       "category": "indian",
       "ingredients": [
-        { "item": "boneless skinless chicken thighs", "quantity": 7, "unit": "whole" },
-        { "item": "bay leaf", "quantity": 1, "unit": "whole" },
-        { "item": "cinnamon stick", "quantity": 0.5, "unit": "inch" },
-        { "item": "green cardamom pods", "quantity": 4, "unit": "whole" },
-        { "item": "cloves", "quantity": 4, "unit": "whole" },
-        { "item": "fennel seeds", "quantity": 1, "unit": "tsp" },
-        { "item": "fresh ginger", "quantity": 1, "unit": "tsp chopped" },
-        { "item": "garlic cloves", "quantity": null, "unit": "1 tsp chopped" },
-        { "item": "onion", "quantity": 1, "unit": "cup chopped" },
-        { "item": "tomatoes", "quantity": 1, "unit": "cup chopped" },
-        { "item": "cilantro", "quantity": 0.25, "unit": "cup chopped" },
-        { "item": "fresh mint leaves", "quantity": 0.25, "unit": "cup chopped" },
-        { "item": "turmeric powder", "quantity": 0.25, "unit": "tsp" },
-        { "item": "Madras curry powder", "quantity": 2, "unit": "tbsp" },
-        { "item": "hot red pepper powder", "quantity": 0.5, "unit": "tsp" },
-        { "item": "salt", "quantity": 1, "unit": "tbsp" },
-        { "item": "sour cream", "quantity": 3, "unit": "tbsp" },
-        { "item": "oil", "quantity": 0.25, "unit": "cup" }
+        {
+          "item": "boneless skinless chicken thighs",
+          "quantity": 7,
+          "unit": "whole"
+        },
+        {
+          "item": "bay leaf",
+          "quantity": 1,
+          "unit": "whole"
+        },
+        {
+          "item": "cinnamon stick",
+          "quantity": 0.5,
+          "unit": "inch"
+        },
+        {
+          "item": "green cardamom pods",
+          "quantity": 4,
+          "unit": "whole"
+        },
+        {
+          "item": "cloves",
+          "quantity": 4,
+          "unit": "whole"
+        },
+        {
+          "item": "fennel seeds",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "fresh ginger",
+          "quantity": 1,
+          "unit": "tsp chopped"
+        },
+        {
+          "item": "garlic cloves",
+          "quantity": null,
+          "unit": "1 tsp chopped"
+        },
+        {
+          "item": "onion",
+          "quantity": 1,
+          "unit": "cup chopped"
+        },
+        {
+          "item": "tomatoes",
+          "quantity": 1,
+          "unit": "cup chopped"
+        },
+        {
+          "item": "cilantro",
+          "quantity": 0.25,
+          "unit": "cup chopped"
+        },
+        {
+          "item": "fresh mint leaves",
+          "quantity": 0.25,
+          "unit": "cup chopped"
+        },
+        {
+          "item": "turmeric powder",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "item": "Madras curry powder",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "hot red pepper powder",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "salt",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "sour cream",
+          "quantity": 3,
+          "unit": "tbsp"
+        },
+        {
+          "item": "oil",
+          "quantity": 0.25,
+          "unit": "cup"
+        }
       ],
       "instructions": "Heat oil in large pot. Fry items 1-11 one by one until onion and tomatoes cook down. Add spices (items 12-15) and 1.5-2 cups water. When water boils add chicken. Once cooked through add sour cream and stir until gravy thickens. Note: if you don't have items 1-5 (whole spices), skip and use items 6-16.",
       "source": "personal (handwritten family recipe)"
@@ -557,21 +1793,81 @@
       "name": "Cuban Shrimp Creole",
       "category": "everything_else",
       "ingredients": [
-        { "item": "shrimp", "quantity": 1, "unit": "lb" },
-        { "item": "tomato sauce", "quantity": 8, "unit": "oz" },
-        { "item": "onion", "quantity": 0.5, "unit": "whole" },
-        { "item": "red bell pepper", "quantity": 0.5, "unit": "whole" },
-        { "item": "green bell pepper", "quantity": 0.5, "unit": "whole" },
-        { "item": "garlic cloves", "quantity": 3, "unit": "whole" },
-        { "item": "bay leaf", "quantity": 1, "unit": "whole" },
-        { "item": "oregano", "quantity": 1, "unit": "tsp" },
-        { "item": "sazon", "quantity": 0.5, "unit": "tsp" },
-        { "item": "white wine", "quantity": 0.25, "unit": "cup" },
-        { "item": "water", "quantity": 0.5, "unit": "cup" },
-        { "item": "capers", "quantity": 2, "unit": "tbsp" },
-        { "item": "hot sauce", "quantity": 2, "unit": "tsp" },
-        { "item": "salt", "quantity": null, "unit": "to taste" },
-        { "item": "black pepper", "quantity": null, "unit": "to taste" }
+        {
+          "item": "shrimp",
+          "quantity": 1,
+          "unit": "lb"
+        },
+        {
+          "item": "tomato sauce",
+          "quantity": 8,
+          "unit": "oz"
+        },
+        {
+          "item": "onion",
+          "quantity": 0.5,
+          "unit": "whole"
+        },
+        {
+          "item": "red bell pepper",
+          "quantity": 0.5,
+          "unit": "whole"
+        },
+        {
+          "item": "green bell pepper",
+          "quantity": 0.5,
+          "unit": "whole"
+        },
+        {
+          "item": "garlic cloves",
+          "quantity": 3,
+          "unit": "whole"
+        },
+        {
+          "item": "bay leaf",
+          "quantity": 1,
+          "unit": "whole"
+        },
+        {
+          "item": "oregano",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "sazon",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "white wine",
+          "quantity": 0.25,
+          "unit": "cup"
+        },
+        {
+          "item": "water",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "item": "capers",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "hot sauce",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "item": "salt",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "black pepper",
+          "quantity": null,
+          "unit": "to taste"
+        }
       ],
       "source": "cookedbyjulie.com"
     },
@@ -580,19 +1876,71 @@
       "name": "Pear Walnut Blue Cheese Salad",
       "category": "healthy",
       "ingredients": [
-        { "item": "mixed salad greens", "quantity": 5, "unit": "oz" },
-        { "item": "fresh pears", "quantity": 2, "unit": "whole" },
-        { "item": "walnuts", "quantity": 1, "unit": "cup" },
-        { "item": "dried cranberries", "quantity": 0.33, "unit": "cup" },
-        { "item": "blue cheese crumbles", "quantity": 0.33, "unit": "cup" },
-        { "item": "butter", "quantity": 1, "unit": "tbsp" },
-        { "item": "sugar", "quantity": 0.25, "unit": "cup" },
-        { "item": "water", "quantity": 1, "unit": "tbsp" },
-        { "item": "lemon", "quantity": 1, "unit": "whole" },
-        { "item": "garlic clove", "quantity": 1, "unit": "whole" },
-        { "item": "Dijon mustard", "quantity": 0.5, "unit": "tsp" },
-        { "item": "olive oil", "quantity": 0.5, "unit": "cup" },
-        { "item": "salt", "quantity": 0.25, "unit": "tsp" }
+        {
+          "item": "mixed salad greens",
+          "quantity": 5,
+          "unit": "oz"
+        },
+        {
+          "item": "fresh pears",
+          "quantity": 2,
+          "unit": "whole"
+        },
+        {
+          "item": "walnuts",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "item": "dried cranberries",
+          "quantity": 0.33,
+          "unit": "cup"
+        },
+        {
+          "item": "blue cheese crumbles",
+          "quantity": 0.33,
+          "unit": "cup"
+        },
+        {
+          "item": "butter",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "sugar",
+          "quantity": 0.25,
+          "unit": "cup"
+        },
+        {
+          "item": "water",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "lemon",
+          "quantity": 1,
+          "unit": "whole"
+        },
+        {
+          "item": "garlic clove",
+          "quantity": 1,
+          "unit": "whole"
+        },
+        {
+          "item": "Dijon mustard",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "olive oil",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "item": "salt",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
       ],
       "source": "simplylakita.com"
     },
@@ -601,26 +1949,106 @@
       "name": "Moroccan Baked Eggplant with Beef",
       "category": "everything_else",
       "ingredients": [
-        { "item": "eggplant", "quantity": 2, "unit": "whole" },
-        { "item": "kosher salt", "quantity": 0.75, "unit": "tsp" },
-        { "item": "extra virgin olive oil", "quantity": 2, "unit": "tbsp" },
-        { "item": "lemon juice", "quantity": 1, "unit": "tbsp" },
-        { "item": "ground beef or lamb", "quantity": 250, "unit": "g" },
-        { "item": "garlic clove", "quantity": 1, "unit": "whole" },
-        { "item": "onion", "quantity": 0.5, "unit": "whole" },
-        { "item": "tomato paste", "quantity": 2, "unit": "tsp" },
-        { "item": "coriander", "quantity": 1.5, "unit": "tsp" },
-        { "item": "paprika", "quantity": 1.5, "unit": "tsp" },
-        { "item": "cumin", "quantity": 1, "unit": "tsp" },
-        { "item": "allspice powder", "quantity": 0.75, "unit": "tsp" },
-        { "item": "garlic powder", "quantity": 0.5, "unit": "tsp" },
-        { "item": "ginger", "quantity": 0.5, "unit": "tsp" },
-        { "item": "turmeric powder", "quantity": 0.5, "unit": "tsp" },
-        { "item": "cinnamon", "quantity": 0.25, "unit": "tsp" },
-        { "item": "cayenne pepper", "quantity": 0.25, "unit": "tsp" },
-        { "item": "plain yogurt", "quantity": null, "unit": "to serve" },
-        { "item": "cilantro leaves", "quantity": 2, "unit": "tbsp" },
-        { "item": "pine nuts", "quantity": 2, "unit": "tbsp" }
+        {
+          "item": "eggplant",
+          "quantity": 2,
+          "unit": "whole"
+        },
+        {
+          "item": "kosher salt",
+          "quantity": 0.75,
+          "unit": "tsp"
+        },
+        {
+          "item": "extra virgin olive oil",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "lemon juice",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "ground beef or lamb",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "item": "garlic clove",
+          "quantity": 1,
+          "unit": "whole"
+        },
+        {
+          "item": "onion",
+          "quantity": 0.5,
+          "unit": "whole"
+        },
+        {
+          "item": "tomato paste",
+          "quantity": 2,
+          "unit": "tsp"
+        },
+        {
+          "item": "coriander",
+          "quantity": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "paprika",
+          "quantity": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "cumin",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "allspice powder",
+          "quantity": 0.75,
+          "unit": "tsp"
+        },
+        {
+          "item": "garlic powder",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "ginger",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "turmeric powder",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "cinnamon",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "item": "cayenne pepper",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "item": "plain yogurt",
+          "quantity": null,
+          "unit": "to serve"
+        },
+        {
+          "item": "cilantro leaves",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "pine nuts",
+          "quantity": 2,
+          "unit": "tbsp"
+        }
       ],
       "source": "recipetineats.com"
     },
@@ -629,16 +2057,56 @@
       "name": "Pad Ka Prao",
       "category": "everything_else",
       "ingredients": [
-        { "item": "ground pork, beef, or chicken", "quantity": 1, "unit": "lb" },
-        { "item": "garlic cloves", "quantity": 7, "unit": "whole" },
-        { "item": "bird's eye chilies", "quantity": 7, "unit": "whole" },
-        { "item": "shallot", "quantity": 1, "unit": "large" },
-        { "item": "vegetable oil", "quantity": 2, "unit": "tbsp" },
-        { "item": "fish sauce", "quantity": 1, "unit": "tbsp" },
-        { "item": "soy sauce or seasoning sauce", "quantity": 2, "unit": "tbsp" },
-        { "item": "dark sweet soy sauce (kecap manis)", "quantity": 1, "unit": "tbsp" },
-        { "item": "oyster sauce", "quantity": 1, "unit": "tbsp" },
-        { "item": "holy basil leaves", "quantity": 1, "unit": "cup" }
+        {
+          "item": "ground pork, beef, or chicken",
+          "quantity": 1,
+          "unit": "lb"
+        },
+        {
+          "item": "garlic cloves",
+          "quantity": 7,
+          "unit": "whole"
+        },
+        {
+          "item": "bird's eye chilies",
+          "quantity": 7,
+          "unit": "whole"
+        },
+        {
+          "item": "shallot",
+          "quantity": 1,
+          "unit": "large"
+        },
+        {
+          "item": "vegetable oil",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "fish sauce",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "soy sauce or seasoning sauce",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "dark sweet soy sauce (kecap manis)",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "oyster sauce",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "holy basil leaves",
+          "quantity": 1,
+          "unit": "cup"
+        }
       ],
       "source": "shesimmers.com"
     },
@@ -647,20 +2115,76 @@
       "name": "Black Bean Burger",
       "category": "everything_else",
       "ingredients": [
-        { "item": "black beans (canned)", "quantity": 2, "unit": "15oz cans" },
-        { "item": "vegetable oil", "quantity": 4, "unit": "tbsp" },
-        { "item": "onion", "quantity": 1, "unit": "medium" },
-        { "item": "poblano pepper", "quantity": 1, "unit": "large" },
-        { "item": "garlic cloves", "quantity": 3, "unit": "whole" },
-        { "item": "chipotle chile in adobo sauce", "quantity": 1, "unit": "whole" },
-        { "item": "roasted cashews", "quantity": 0.75, "unit": "cup" },
-        { "item": "feta or cotija cheese", "quantity": 0.5, "unit": "cup" },
-        { "item": "panko breadcrumbs", "quantity": 0.75, "unit": "cup" },
-        { "item": "egg", "quantity": 1, "unit": "whole" },
-        { "item": "mayonnaise", "quantity": 2, "unit": "tbsp" },
-        { "item": "salt", "quantity": null, "unit": "to taste" },
-        { "item": "black pepper", "quantity": null, "unit": "to taste" },
-        { "item": "hamburger buns", "quantity": 8, "unit": "whole" }
+        {
+          "item": "black beans (canned)",
+          "quantity": 2,
+          "unit": "15oz cans"
+        },
+        {
+          "item": "vegetable oil",
+          "quantity": 4,
+          "unit": "tbsp"
+        },
+        {
+          "item": "onion",
+          "quantity": 1,
+          "unit": "medium"
+        },
+        {
+          "item": "poblano pepper",
+          "quantity": 1,
+          "unit": "large"
+        },
+        {
+          "item": "garlic cloves",
+          "quantity": 3,
+          "unit": "whole"
+        },
+        {
+          "item": "chipotle chile in adobo sauce",
+          "quantity": 1,
+          "unit": "whole"
+        },
+        {
+          "item": "roasted cashews",
+          "quantity": 0.75,
+          "unit": "cup"
+        },
+        {
+          "item": "feta or cotija cheese",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "item": "panko breadcrumbs",
+          "quantity": 0.75,
+          "unit": "cup"
+        },
+        {
+          "item": "egg",
+          "quantity": 1,
+          "unit": "whole"
+        },
+        {
+          "item": "mayonnaise",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "salt",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "black pepper",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "hamburger buns",
+          "quantity": 8,
+          "unit": "whole"
+        }
       ],
       "source": "Kenji Lopez / Serious Eats"
     },
@@ -669,6 +2193,229 @@
       "name": "Peri Peri Paneer Wrap",
       "category": "everything_else",
       "ingredients": [],
+      "source": "https://www.youtube.com/watch?v=sDbOTaJfkWU"
+    },
+    {
+      "id": "full-written-recipe-for-healthy-peri-peri-paneer-wrap",
+      "name": "Full Written recipe for Healthy peri peri paneer wrap",
+      "category": "everything_else",
+      "ingredients": [
+        {
+          "item": "wheat flour",
+          "quantity": 2,
+          "unit": "cups"
+        },
+        {
+          "item": "spinach puree",
+          "quantity": 0.75,
+          "unit": "cup"
+        },
+        {
+          "item": "salt",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "water",
+          "quantity": null,
+          "unit": "as required"
+        },
+        {
+          "item": "tomatoes",
+          "quantity": 1,
+          "unit": "medium"
+        },
+        {
+          "item": "kashmiri red chillies",
+          "quantity": 17.5,
+          "unit": "whole"
+        },
+        {
+          "item": "green chilli",
+          "quantity": 1,
+          "unit": "whole"
+        },
+        {
+          "item": "garlic",
+          "quantity": 4.5,
+          "unit": "cloves"
+        },
+        {
+          "item": "black salt",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "jeera powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "vinegar",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "black pepper powder",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "item": "jaggery",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "oil",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "water",
+          "quantity": 100,
+          "unit": "ml"
+        },
+        {
+          "item": "lemon juice",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "thick curd",
+          "quantity": 1,
+          "unit": "cup"
+        },
+        {
+          "item": "garlic juice",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "lemon juice",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "fresh coriander",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "black pepper powder",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "red chilli powder",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "black salt",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "cinnamon powder",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "item": "garlic powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "ginger powder",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "oregano",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "salt",
+          "quantity": 0.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "olive oil",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "garlic",
+          "quantity": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "green chillies",
+          "quantity": 1.5,
+          "unit": "whole"
+        },
+        {
+          "item": "onions",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "item": "mixed bell peppers",
+          "quantity": 0.75,
+          "unit": "cup"
+        },
+        {
+          "item": "sweet corn",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "item": "peri peri spice mix",
+          "quantity": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "salt",
+          "quantity": null,
+          "unit": "to taste"
+        },
+        {
+          "item": "lemon juice",
+          "quantity": 1,
+          "unit": "tsp"
+        },
+        {
+          "item": "paneer",
+          "quantity": 300,
+          "unit": "gm"
+        },
+        {
+          "item": "fresh coriander",
+          "quantity": null,
+          "unit": "as needed"
+        },
+        {
+          "item": "lettuce",
+          "quantity": null,
+          "unit": "as needed"
+        },
+        {
+          "item": "tomatoes",
+          "quantity": null,
+          "unit": "as needed"
+        },
+        {
+          "item": "onions",
+          "quantity": null,
+          "unit": "as needed"
+        },
+        {
+          "item": "pomegranate seeds",
+          "quantity": null,
+          "unit": "as needed"
+        }
+      ],
       "source": "https://www.youtube.com/watch?v=sDbOTaJfkWU"
     }
   ]

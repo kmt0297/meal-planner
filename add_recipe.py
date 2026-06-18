@@ -30,9 +30,14 @@ def get_anthropic_client():
 
 def get_youtube_description(url):
     print(f"📺 Fetching YouTube description...")
+    import certifi
+    import os
+    env = os.environ.copy()
+    env["SSL_CERT_FILE"] = certifi.where()
+    env["REQUESTS_CA_BUNDLE"] = certifi.where()
     result = subprocess.run(
-        ["yt-dlp", "--skip-download", "--print", "description", "--print", "title", url],
-        capture_output=True, text=True
+        ["yt-dlp", "--no-check-certificate", "--skip-download", "--print", "description", "--print", "title", url],
+        capture_output=True, text=True, env=env
     )
     if result.returncode != 0:
         print(f"❌ yt-dlp failed: {result.stderr}")
