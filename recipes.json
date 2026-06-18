@@ -641,6 +641,35 @@
         { "item": "holy basil leaves", "quantity": 1, "unit": "cup" }
       ],
       "source": "shesimmers.com"
+    },
+    {
+      "id": "black-bean-burger",
+      "name": "Black Bean Burger",
+      "category": "everything_else",
+      "ingredients": [
+        { "item": "black beans (canned)", "quantity": 2, "unit": "15oz cans" },
+        { "item": "vegetable oil", "quantity": 4, "unit": "tbsp" },
+        { "item": "onion", "quantity": 1, "unit": "medium" },
+        { "item": "poblano pepper", "quantity": 1, "unit": "large" },
+        { "item": "garlic cloves", "quantity": 3, "unit": "whole" },
+        { "item": "chipotle chile in adobo sauce", "quantity": 1, "unit": "whole" },
+        { "item": "roasted cashews", "quantity": 0.75, "unit": "cup" },
+        { "item": "feta or cotija cheese", "quantity": 0.5, "unit": "cup" },
+        { "item": "panko breadcrumbs", "quantity": 0.75, "unit": "cup" },
+        { "item": "egg", "quantity": 1, "unit": "whole" },
+        { "item": "mayonnaise", "quantity": 2, "unit": "tbsp" },
+        { "item": "salt", "quantity": null, "unit": "to taste" },
+        { "item": "black pepper", "quantity": null, "unit": "to taste" },
+        { "item": "hamburger buns", "quantity": 8, "unit": "whole" }
+      ],
+      "source": "Kenji Lopez / Serious Eats"
+    },
+    {
+      "id": "peri-peri-paneer-wrap",
+      "name": "Peri Peri Paneer Wrap",
+      "category": "everything_else",
+      "ingredients": [],
+      "source": "https://www.youtube.com/watch?v=sDbOTaJfkWU"
     }
   ]
 }
