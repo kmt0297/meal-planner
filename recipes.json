@@ -551,6 +551,78 @@
       ],
       "instructions": "Heat oil in large pot. Fry items 1-11 one by one until onion and tomatoes cook down. Add spices (items 12-15) and 1.5-2 cups water. When water boils add chicken. Once cooked through add sour cream and stir until gravy thickens. Note: if you don't have items 1-5 (whole spices), skip and use items 6-16.",
       "source": "personal (handwritten family recipe)"
+    },
+    {
+      "id": "cuban-shrimp-creole",
+      "name": "Cuban Shrimp Creole",
+      "category": "everything_else",
+      "ingredients": [
+        { "item": "shrimp", "quantity": 1, "unit": "lb" },
+        { "item": "tomato sauce", "quantity": 8, "unit": "oz" },
+        { "item": "onion", "quantity": 0.5, "unit": "whole" },
+        { "item": "red bell pepper", "quantity": 0.5, "unit": "whole" },
+        { "item": "green bell pepper", "quantity": 0.5, "unit": "whole" },
+        { "item": "garlic cloves", "quantity": 3, "unit": "whole" },
+        { "item": "bay leaf", "quantity": 1, "unit": "whole" },
+        { "item": "oregano", "quantity": 1, "unit": "tsp" },
+        { "item": "sazon", "quantity": 0.5, "unit": "tsp" },
+        { "item": "white wine", "quantity": 0.25, "unit": "cup" },
+        { "item": "water", "quantity": 0.5, "unit": "cup" },
+        { "item": "capers", "quantity": 2, "unit": "tbsp" },
+        { "item": "hot sauce", "quantity": 2, "unit": "tsp" },
+        { "item": "salt", "quantity": null, "unit": "to taste" },
+        { "item": "black pepper", "quantity": null, "unit": "to taste" }
+      ],
+      "source": "cookedbyjulie.com"
+    },
+    {
+      "id": "pear-walnut-blue-cheese-salad",
+      "name": "Pear Walnut Blue Cheese Salad",
+      "category": "healthy",
+      "ingredients": [
+        { "item": "mixed salad greens", "quantity": 5, "unit": "oz" },
+        { "item": "fresh pears", "quantity": 2, "unit": "whole" },
+        { "item": "walnuts", "quantity": 1, "unit": "cup" },
+        { "item": "dried cranberries", "quantity": 0.33, "unit": "cup" },
+        { "item": "blue cheese crumbles", "quantity": 0.33, "unit": "cup" },
+        { "item": "butter", "quantity": 1, "unit": "tbsp" },
+        { "item": "sugar", "quantity": 0.25, "unit": "cup" },
+        { "item": "water", "quantity": 1, "unit": "tbsp" },
+        { "item": "lemon", "quantity": 1, "unit": "whole" },
+        { "item": "garlic clove", "quantity": 1, "unit": "whole" },
+        { "item": "Dijon mustard", "quantity": 0.5, "unit": "tsp" },
+        { "item": "olive oil", "quantity": 0.5, "unit": "cup" },
+        { "item": "salt", "quantity": 0.25, "unit": "tsp" }
+      ],
+      "source": "simplylakita.com"
+    },
+    {
+      "id": "moroccan-eggplant-beef",
+      "name": "Moroccan Baked Eggplant with Beef",
+      "category": "everything_else",
+      "ingredients": [
+        { "item": "eggplant", "quantity": 2, "unit": "whole" },
+        { "item": "kosher salt", "quantity": 0.75, "unit": "tsp" },
+        { "item": "extra virgin olive oil", "quantity": 2, "unit": "tbsp" },
+        { "item": "lemon juice", "quantity": 1, "unit": "tbsp" },
+        { "item": "ground beef or lamb", "quantity": 250, "unit": "g" },
+        { "item": "garlic clove", "quantity": 1, "unit": "whole" },
+        { "item": "onion", "quantity": 0.5, "unit": "whole" },
+        { "item": "tomato paste", "quantity": 2, "unit": "tsp" },
+        { "item": "coriander", "quantity": 1.5, "unit": "tsp" },
+        { "item": "paprika", "quantity": 1.5, "unit": "tsp" },
+        { "item": "cumin", "quantity": 1, "unit": "tsp" },
+        { "item": "allspice powder", "quantity": 0.75, "unit": "tsp" },
+        { "item": "garlic powder", "quantity": 0.5, "unit": "tsp" },
+        { "item": "ginger", "quantity": 0.5, "unit": "tsp" },
+        { "item": "turmeric powder", "quantity": 0.5, "unit": "tsp" },
+        { "item": "cinnamon", "quantity": 0.25, "unit": "tsp" },
+        { "item": "cayenne pepper", "quantity": 0.25, "unit": "tsp" },
+        { "item": "plain yogurt", "quantity": null, "unit": "to serve" },
+        { "item": "cilantro leaves", "quantity": 2, "unit": "tbsp" },
+        { "item": "pine nuts", "quantity": 2, "unit": "tbsp" }
+      ],
+      "source": "recipetineats.com"
     }
   ]
 }
