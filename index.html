@@ -359,8 +359,8 @@
       </div>
 
       <div class="add-field">
-        <label>Anthropic API Key <span style="color:#aaa;font-weight:400;">(used locally, never stored)</span></label>
-        <input id="add-apikey" type="password" placeholder="sk-ant-..." />
+        <label>Anthropic API Key <span style="color:#aaa;font-weight:400;">(saved in your browser)</span></label>
+        <input id="add-apikey" type="password" placeholder="sk-ant-..." oninput="localStorage.setItem('anthropic_key', this.value)" />
       </div>
 
       <button class="btn btn-primary" style="width:100%;margin-top:8px;" onclick="extractIngredients()">
@@ -696,6 +696,10 @@ function emailList() {
 }
 
 loadRecipes();
+
+// Pre-fill saved API key
+const savedKey = localStorage.getItem('anthropic_key');
+if (savedKey) document.getElementById('add-apikey').value = savedKey;
 
 // ── Add Recipe View ──────────────────────────────────────────
 
